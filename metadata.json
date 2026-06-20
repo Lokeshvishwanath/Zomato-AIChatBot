@@ -1,0 +1,6 @@
+{
+  "name": "Zomato AI Mood Chatbot Strategy & MVP Simulator",
+  "description": "An interactive executive product strategy dashboard and live functional prototype of Zomato's AI Mood Chatbot MVP launch.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
